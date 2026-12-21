@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Призрачный фестиваль — три плаката</title>
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #000; }
+body { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+main { width: min(100%, 200vh); width: min(100%, 200dvh); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+video { width: 100%; aspect-ratio: 2 / 3; display: block; object-fit: contain; background: #000; }
+@media (max-aspect-ratio: 4/5) {
+  main { width: min(100%, 66.667vh); width: min(100%, 66.667dvh); grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<main aria-label="Призрачный фестиваль">
+<video src="video2.mp4" aria-label="Проявление" autoplay muted loop playsinline controls preload="auto"></video>
+<video src="video.mp4" aria-label="Движение" autoplay muted loop playsinline controls preload="auto"></video>
+<video src="video3.mp4" aria-label="Исчезновение" autoplay muted loop playsinline controls preload="auto"></video>
+</main>
+</body>
+</html>
